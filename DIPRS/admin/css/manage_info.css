@@ -1,0 +1,52 @@
+
+.info-timestamp-text {
+    font-size: 0.85rem;
+}
+
+.info-management-card {
+    width: 100%;
+    display: block !important;
+}
+
+.content-wrapper .row .col-12 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+}
+
+.info-textarea {
+    width: 100%; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    resize: none;
+    font-family: 'Ubuntu', sans-serif;
+    color: #495057;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-textarea:focus {
+    border-color: #047edf;
+    box-shadow: 0 0 8px rgba(4, 126, 223, 0.15);
+    outline: none;
+}
+
+
+.btn-save-gradient {
+    background: linear-gradient(to right, #90caf9, #047edf); 
+    border: none; 
+    padding: 10px 25px; 
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-save-gradient:hover {
+    opacity: 0.9;
+}
+
+.btn-save-gradient:active {
+    transform: scale(0.98);
+}
+.bg-gradient-primary { background: linear-gradient(to right, #90caf9, #047edf 99%); }

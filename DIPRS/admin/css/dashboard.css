@@ -1,0 +1,198 @@
+/* --- SEKTOR 1: KAD STATISTIK ATAS --- */
+.col-md-4 { width: 33.33%; padding: 15px; }
+.col-md-6 { width: 50%; padding: 15px; }
+
+/* Operational Diagnostic Metrics Summary Cards Override Layouts */
+.stat-card {
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 25px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+.stat-card h4, .stat-card h3, .stat-card i {
+    color: #ffffff !important;
+    margin-bottom: 0;
+}
+
+.stat-card h3 {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    margin-top: 5px !important;
+}
+
+.bg-gradient-total { background: linear-gradient(to right, #3a7bd5, #3a6073) !important; }
+.bg-gradient-high  { background: linear-gradient(to right, #ff416c, #ff4b2b) !important; }
+.bg-gradient-low   { background: linear-gradient(to right, #11998e, #38ef7d) !important; }
+
+/* --- SEKTOR 2: GRIDS CARTA KDD --- */
+.chart-grid-card {
+    background: #ffffff; 
+    border-radius: 10px; 
+    border: none; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    transition: box-shadow 0.2s ease;
+}
+
+.chart-grid-card:hover {
+    box-shadow: 0 6px 20px rgba(154, 85, 255, 0.08);
+}
+
+.chart-grid-card .card-body {
+    padding: 1.5rem;
+}
+
+.chart-title-header {
+    font-size: 1rem; 
+    font-weight: 500; 
+    color: #343a40; 
+    border-bottom: 1px solid #f1f3f9; 
+    padding-bottom: 12px;
+}
+
+.chart-container-box-large {
+    position: relative; 
+    width: 100%; 
+    height: 320px;
+}
+
+.chart-container-box-normal {
+    position: relative; 
+    width: 100%; 
+    height: 300px;
+}
+/* --- SEKTOR 3: LIVE EDIT HISTORY TABLE --- */
+.dashboard-table-card {
+    background: #ffffff;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.dashboard-table-card .card-body {
+    padding: 1.5rem;
+}
+
+.dashboard-data-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 15px;
+}
+
+.dashboard-data-table th {
+    background-color: #f8fafc;
+    font-weight: 600;
+    color: #4a5568;
+    padding: 12px 15px;
+    border-bottom: 2px solid #e2e8f0;
+    font-size: 0.9rem;
+}
+
+.dashboard-data-table td {
+    padding: 14px 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+
+.dashboard-table-card {
+    background: #ffffff;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.table-responsive-excel {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+.dashboard-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+/* Header Lembaran Excel Modern */
+.dashboard-data-table th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+    color: #334155;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+/* Cell Data Spreadsheet Padat */
+.dashboard-data-table td {
+    padding: 8px 10px;
+    vertical-align: middle;
+    border: 1px solid #e2e8f0;
+    font-size: 0.8rem;
+    color: #334155;
+    white-space: nowrap;
+}
+
+
+.dashboard-data-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.dashboard-data-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Lencana Hasil Ramalan Model AI */
+.badge-risk-high {
+    background-color: #fee2e2;
+    color: #ef4444;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #fca5a5;
+}
+
+.badge-risk-low {
+    background-color: #dcfce7;
+    color: #22c55e;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #86efac;
+}
+.bg-gradient-primary { background: linear-gradient(to right, #90caf9, #047edf 99%); }
+
+.main-panel {
+    max-width: calc(100% - 260px);
+    width: 100%;
+}
+
+
+.content-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+.table-responsive-excel {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    display: block !important;
+}
+

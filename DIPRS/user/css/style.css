@@ -1,0 +1,307 @@
+/* ==========================================================================
+   DIPRS GLOBAL DESIGN LANGUAGE SYSTEM (CORE FRAMEWORK)
+   ========================================================================== */
+
+/* Core Typography & Adaptive Box Sizing Constraints */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+body {
+    background-color: #f2edf3;
+    color: #343a40;
+}
+
+/* Master Scroller Core Component Framework Layout */
+.container-scroller {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ==========================================================================
+   NAVIGATION FRAMEWORK MATRIX (PERSISTENT SIDEBAR COMPONENT)
+   ========================================================================== */
+.sidebar {
+    width: 260px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    z-index: 11;
+}
+
+.sidebar.closed {
+    margin-left: -260px;
+}
+
+.sidebar-brand-wrapper {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0072ff;
+}
+
+/* Profile Identification Metadata Frame */
+.nav-profile {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f2edf3;
+    margin-bottom: 10px;
+}
+
+.nav-profile-image img {
+    width: 44px;
+    border-radius: 100%;
+}
+
+.nav-profile-text {
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-profile-text .font-weight-bold {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.nav-profile-text .text-small {
+    font-size: 0.75rem;
+    color: #9c9fa6;
+}
+
+/* Sidebar Anchor Interfacing Unordered Matrices */
+.nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    color: #3e4b5b;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-item.active .nav-link, 
+.nav-item .nav-link:hover {
+    color: #0072ff;
+}
+
+/* Text Truncation Framework for Sidebar Profiles */
+.sidebar-profile-name {
+    display: block;
+    width: 140px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   TOP APPLICATION BANNER NAVIGATION (PERSISTENT NAVBAR COMPONENT)
+   ========================================================================== */
+.main-panel {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.navbar {
+    height: 70px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.navbar-menu-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.navbar-nav-right {
+    margin-left: auto; 
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.nav-item.nav-profile .nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #343a40;
+}
+
+.navbar-toggler {
+    background: transparent;
+    border: none;
+    font-size: 1.2rem;
+    color: #b66dff;
+    cursor: pointer;
+}
+
+/* Persistent Architectural Navigation Assets */
+.nav-profile-name {
+    margin: 0 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.search-field .input-group {
+    display: flex;
+    align-items: center;
+    background: #f2edf3;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-left: 20px;
+}
+
+.search-field input {
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 10px;
+    width: 250px;
+}
+
+/* ==========================================================================
+   PERSISTENT VIEWPORT WRAPPER & CORE CARD ATTRIBUTES
+   ========================================================================== */
+.content-wrapper {
+    padding: 30px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.page-title-icon {
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0px 3px 8.3px 0.7px rgba(0, 114, 255, 0.35);
+}
+
+.overview-text {
+    font-size: 0.85rem;
+    color: #0072ff;
+    cursor: pointer;
+}
+
+/* Universal Generic Grid Partition Base Engine */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -15px;
+}
+
+.card {
+    border: none;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+.card-img-holder {
+    position: relative;
+}
+
+.card-img-absolute {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    opacity: 0.5;
+}
+
+/* Global Functional Utilities Layout Vectors */
+.text-white { color: #fff !important; }
+.text-danger { color: #fe7096 !important; }
+.mb-3 { margin-bottom: 1rem; }
+.mb-5 { margin-bottom: 3rem; }
+.mt-4 { margin-top: 1.5rem; }
+.float-right { float: right; opacity: 0.5; font-size: 1.2rem; }
+
+/* ==========================================================================
+   NAVBAR USER DROPDOWN COMPONENT STRUCTURE
+   ========================================================================== */
+.dropdown-menu {
+    display: none; 
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    min-width: 160px;
+    padding: 10px 0;
+    z-index: 1000;
+    margin-top: 10px;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: #343a40;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #0072ff;
+}
+
+.dropdown-item i {
+    margin-right: 12px;
+    font-size: 1rem;
+}
+
+.sidebar-brand-wrapper img {
+    width: 250px; 
+    height: auto; 
+    margin-top: 25px;
+}
+
+.navbar-profile-avatar {
+    width: 35px; 
+    border-radius: 50%;
+}

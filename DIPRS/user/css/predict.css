@@ -1,0 +1,166 @@
+
+/* ==========================================================================
+   MASTER CARD FRAMEWORK SPECIFICATIONS
+   ========================================================================== */
+.card-predict-wrapper {
+    border-radius: 15px !important; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important; 
+    border-top: 5px solid #0072ff !important;
+}
+
+.card-predict-body {
+    padding: 40px !important;
+}
+
+/* ==========================================================================
+   FORCED GRID SYSTEM RESET (FIXES OVERLAPPING & COLLISION)
+   ========================================================================== */
+/* Memaksa layout row menggunakan sistem flexbox yang betul */
+.card-predict-body .row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    margin-right: -15px !important;
+    margin-left: -15px !important;
+}
+
+/* Memaksa lajur col-md-6 pecah 2 tiang seimbang (50% kelebaran) */
+.card-predict-body .col-md-6 {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+    padding-right: 15px !important;
+    padding-left: 15px !important;
+    margin-bottom: 25px !important; /* Jarak penahan baris bawah */
+}
+
+/* Memaksa lajur col-md-4 pecah 3 tiang seimbang (33.33% kelebaran) */
+.card-predict-body .col-md-4 {
+    flex: 0 0 33.333333% !important;
+    max-width: 33.333333% !important;
+    padding-right: 15px !important;
+    padding-left: 15px !important;
+    margin-bottom: 25px !important; /* Jarak penahan baris bawah */
+}
+
+/* Interactive Analytical Form Ingestion Elements */
+.form-label { 
+    font-weight: 500 !important; 
+    color: #343a40 !important; 
+    font-size: 0.95rem !important; 
+    margin-bottom: 12px !important; 
+    display: block !important; 
+}
+
+/* ==========================================================================
+   SPECIALIZED INPUT BAR MATRIX OVERRIDES
+   ========================================================================== */
+.input-wrapper-relative { 
+    position: relative !important; 
+    width: 100% !important;
+}
+
+.form-control, .form-select { 
+    border: 1px solid #ddd !important; 
+    border-radius: 8px !important; 
+    padding: 14px 15px 14px 45px !important; /* Ruang padding kiri untuk ikon */
+    width: 100% !important; 
+    box-sizing: border-box !important; 
+    background-color: #fff !important;
+    height: 48px !important; 
+}
+
+.form-control:focus, .form-select:focus { 
+    border-color: #0072ff !important; 
+    outline: none !important; 
+    box-shadow: 0 0 0 0.2rem rgba(0, 114, 255, 0.15) !important; 
+}
+
+/* Structural Absolute Context Alignment for Input Icons (Left Aligned) */
+.input-wrapper-relative .input-icon { 
+    position: absolute !important; 
+    left: 15px !important; 
+    top: 50% !important; 
+    transform: translateY(-50%) !important; 
+    color: #0072ff !important; 
+    font-size: 1.1rem !important;
+    pointer-events: none !important; 
+    z-index: 10 !important;
+}
+
+/* ==========================================================================
+   PREMIUM INTERACTIVE ACTION GATEWAY BUTTON
+   ========================================================================== */
+.btn-predict {
+    background: linear-gradient(to right, #00c6ff, #0072ff) !important;
+    border: none !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+    color: white !important;
+    padding: 15px 40px !important;
+    box-shadow: 0 4px 10px rgba(0, 114, 255, 0.3) !important;
+    display: inline-flex !important;      
+    align-items: center !important;       
+    justify-content: center !important;   
+    gap: 12px !important;                 
+    min-width: 280px !important;
+    transition: 0.3s !important;
+    cursor: pointer !important;
+    margin-top: 20px !important; 
+}
+
+.btn-predict:hover { 
+    transform: translateY(-2px) !important; 
+    box-shadow: 0 6px 15px rgba(0, 114, 255, 0.4) !important; 
+}
+
+/* ==========================================================================
+   REAL-TIME ML INFERENCE RESULTS CARD VIEWPORTS
+   ========================================================================== */
+.result-card-high { 
+    background-color: #ffe4e6 !important; 
+    border: 2px solid #fe7096 !important; 
+    color: #e11d48 !important; 
+    padding: 25px !important; 
+    border-radius: 12px !important; 
+    text-align: center !important; 
+    margin-bottom: 30px !important; 
+    animation: fadeIn 0.5s !important; 
+}
+
+.result-card-low { 
+    background-color: #d1fae5 !important; 
+    border: 2px solid #07cdae !important; 
+    color: #059669 !important; 
+    padding: 25px !important; 
+    border-radius: 12px !important; 
+    text-align: center !important; 
+    margin-bottom: 30px !important; 
+    animation: fadeIn 0.5s !important; 
+}
+
+/* Operational Error Validation Alerts */
+.alert-container-danger {
+    background: #ffe4e6 !important; 
+    color: #e11d48 !important; 
+    padding: 15px !important; 
+    border-radius: 8px !important; 
+    margin-bottom: 25px !important;
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(-10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+/* ==========================================================================
+   HANDHELD VIEWPORT ADAPTATIONS (MOBILE RESPONSIVENESS)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .card-predict-body .col-md-6,
+    .card-predict-body .col-md-4 {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+.bg-gradient-primary { background: linear-gradient(to right, #90caf9, #047edf 99%); }

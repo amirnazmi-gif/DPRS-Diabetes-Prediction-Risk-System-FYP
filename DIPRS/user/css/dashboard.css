@@ -1,0 +1,110 @@
+
+.row-flex-wrapper {
+    display: flex; 
+    flex-wrap: wrap; 
+    margin: -15px;
+}
+
+.row-advisory-wrapper {
+    display: flex; 
+    margin: -15px;
+}
+
+.card-equal-height {
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Diagnostic Operational Risk Telemetry Cards */
+.card-risk-display {
+    padding: 35px;
+}
+
+.card-risk-display h2 {
+    font-size: 2.5rem; 
+    font-weight: 700;
+}
+
+.card-risk-display p {
+    font-size: 0.95rem; 
+    opacity: 0.9;
+}
+
+/* Call-to-Action Interactive Diagnostics Gateway Portlet */
+.card-action-gateway {
+    border-left: 5px solid #0072ff;
+}
+
+.card-action-gateway-body {
+    padding: 35px;
+}
+
+.card-action-gateway h4 {
+    font-size: 1.3rem;
+}
+
+.card-action-gateway p {
+    font-size: 0.95rem; 
+    line-height: 1.5;
+}
+
+/* Systemic Premium Interactive Linear Gradient Controls */
+.btn-diprs-primary {
+    background: linear-gradient(to right, #00c6ff, #0072ff); 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 8px; 
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-diprs-primary:hover {
+    box-shadow: 0 4px 12px rgba(0, 114, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+.btn-diprs-primary a {
+    color: white; 
+    text-decoration: none;
+}
+
+/* Public Advisory Educational Card Portlet */
+.card-advisory-body {
+    padding: 30px;
+}
+
+.card-advisory-body p {
+    line-height: 1.6; 
+    font-size: 0.95rem;
+}
+
+/* Sidebar Branding Visual Constraint Fix */
+
+.col-md-6 { 
+    width: 50%; 
+    padding: 15px; 
+}
+
+.col-12 { 
+    width: 100%; 
+    padding: 15px; 
+}
+
+.card-equal-height { 
+    height: 100%; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+/* Linear Gradient Background Profiles For Core Widgets */
+.bg-gradient-primary { background: linear-gradient(to right, #90caf9, #047edf 99%); }
+.bg-gradient-danger  { background: linear-gradient(to right, #ff416c, #ff4b2b); }
+.bg-gradient-info    { background: linear-gradient(to right, #90caf9, #047edf 99%); }
+.bg-gradient-success { background: linear-gradient(to right, #11998e, #38ef7d); }
+
+/* Desktop Viewport Adaptations Targeting Handheld Displays */
+@media (max-width: 768px) {
+    .col-md-6 { 
+        width: 100%; 
+    }
+}

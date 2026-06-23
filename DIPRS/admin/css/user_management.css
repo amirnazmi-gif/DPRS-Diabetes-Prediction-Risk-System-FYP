@@ -1,0 +1,114 @@
+/**
+ * DIPRS Admin - User Management Module Styling
+ * @version 4.0 (Clean Architecture CSS Sub-System)
+ */
+
+/* Penunjuk Bilangan Total Pengguna */
+.user-count-badge {
+    font-size: 0.8rem; 
+    margin-left: 10px; 
+    color: #ffffff;
+    background: #047edf;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Kotak Bar Carian */
+.search-container input { 
+    border: 1px solid #047edf; 
+    border-radius: 20px; 
+    padding: 8px 20px; 
+    width: 300px; 
+    outline: none; 
+    transition: all 0.3s ease;
+}
+
+.search-container input:focus {
+    border-color: #047edf;
+    box-shadow: 0 0 8px rgba(4, 126, 223, 0.2);
+}
+
+/* Butang Cetak Print */
+.btn-print-report {
+    background: #f8f9fa; 
+    border: 1px solid #ddd; 
+    padding: 8px 14px; 
+    border-radius: 5px; 
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-print-report:hover {
+    background: #e2e2e2;
+}
+
+/* Kawalan Reka Bentuk Jadual */
+.user-management-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.user-management-table th { 
+    background-color: #f8fafc; 
+    font-weight: 600; 
+    color: #4a5568;
+    padding: 15px 20px; 
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.user-management-table td { 
+    padding: 15px 20px; 
+    vertical-align: middle; 
+    border-bottom: 1px solid #edf2f7; 
+}
+
+/* Pembahagian Lebar Lajur Jadual */
+.user-management-table th:nth-child(1) { width: 10%; } /* ID */
+.user-management-table th:nth-child(2) { width: 25%; } /* Name */
+.user-management-table th:nth-child(3) { width: 20%; } /* Username */
+.user-management-table th:nth-child(4) { width: 25%; } /* Email */
+.user-management-table th:nth-child(5) { width: 10%; } /* Status */
+.user-management-table th:nth-child(6) { width: 10%; } /* Action */
+
+/* Lencana Penunjuk Status Sistem */
+.badge-active { 
+    background-color: #07cdae; 
+    color: white; 
+    padding: 5px 12px; 
+    border-radius: 20px; 
+    font-size: 0.8rem; 
+    font-weight: 500;
+}
+
+.badge-inactive { 
+    background-color: #fe7096; 
+    color: white; 
+    padding: 5px 12px; 
+    border-radius: 20px; 
+    font-size: 0.8rem; 
+    font-weight: 500;
+}
+
+/* Kotak Bekas Butang Aksi (Action Row Hub) */
+.action-button-hub {
+    display: flex; 
+    justify-content: center; 
+    gap: 18px; 
+    align-items: center;
+}
+
+.action-button-hub a {
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.action-button-hub a:hover {
+    transform: scale(1.15);
+}
+
+.action-button-hub .toggle-link {
+    font-size: 1.5rem;
+}
+.bg-gradient-primary { background: linear-gradient(to right, #90caf9, #047edf 99%); }
